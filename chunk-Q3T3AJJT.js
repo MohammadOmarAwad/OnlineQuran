@@ -1,4 +1,4 @@
-import{d as x}from"./chunk-IU2PTVL6.js";import{Aa as _,Ib as S,Jb as u,Na as b,V as f,Va as n,Wa as i,Xa as c,ab as r,cb as h,fb as a,gb as p,hb as s,kb as k,wa as g,xa as v,za as t}from"./chunk-L3JNFNPS.js";var I=(()=>{class m{constructor(d){this.sanitizer=d,this.Strings=S,this.Urls=u,this.Running_URL="None",this.Run_Video(u.MakkaLive1,this.IsMakka),this.Run_Video(u.MadineLive1,this.IsMadina)}Run_Video(d,l){let e=`
+import{d as x}from"./chunk-L6A2K562.js";import{Aa as _,Ib as S,Jb as u,Na as b,V as f,Va as n,Wa as i,Xa as c,ab as r,cb as h,fb as a,gb as p,hb as s,kb as k,wa as g,xa as v,za as t}from"./chunk-YSPRF4HZ.js";var I=(()=>{class m{constructor(d){this.sanitizer=d,this.Strings=S,this.Urls=u,this.Running_URL="None",this.Run_Video(u.MakkaLive1,this.IsMakka),this.Run_Video(u.MadineLive1,this.IsMadina)}Run_Video(d,l){let e=`
       <iframe width="95%" height="315"
         src='${d}'
         frameborder="0"

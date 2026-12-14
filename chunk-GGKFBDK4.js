@@ -1,0 +1,1 @@
+import{a}from"./chunk-R3LAKFI3.js";import"./chunk-KJ2DSBCQ.js";import"./chunk-DUO6O2RL.js";import"./chunk-NYISG5IW.js";import"./chunk-L6A2K562.js";import"./chunk-YSPRF4HZ.js";export{a as MainBodyComponent};
