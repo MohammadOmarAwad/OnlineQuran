@@ -26,6 +26,7 @@ export const StringResource = {
   MainPage_Tab_Surahs: "السور",
   MainPage_Tab_Juzs: "الأجزاء",
   MainPage_Tab_Pages: "الصفحات",
+  MainPage_Tab_ShortCusts: "الوصول السريع",
   MainPage_Surah: "سور",
   MainPage_Juz: "الجزء",
   MainPage_Page: "الصفحة",
@@ -81,7 +82,7 @@ export const StringResource = {
 
   Copy: "نسخ",
   RunSound: "تشغيل الأية",
-  Text_to_Letters:"تحويل إلى أحرف",
+  Text_to_Letters: "تحويل إلى أحرف",
 
   Stories: "مواضيع الآيات",
   PrayTimeSetting: "إعدادات أوقات الصلاة",

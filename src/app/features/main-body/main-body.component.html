@@ -2,12 +2,18 @@
 
   <nav style="margin-top: 5px;">
     <div class="nav nav-tabs" id="nav-tab" role="tablist">
-      <button data-testid="gotoPage-search3" class="nav-link active BtnNav" id="nav-Surah-tab" data-bs-toggle="tab" data-bs-target="#nav-Surah" type="button"
-        role="tab" aria-controls="nav-Surah" aria-selected="true">{{Strings.MainPage_Tab_Surahs}}</button>
-      <button data-testid="gotoPage-search" class="nav-link BtnNav" id="nav-Juz-tab" data-bs-toggle="tab" data-bs-target="#nav-Juz" type="button" role="tab"
-        aria-controls="nav-Juz" aria-selected="false">{{Strings.MainPage_Tab_Juzs}}</button>
-      <button data-testid="gotoPage-search2" class="nav-link BtnNav" id="nav-Pages-tab" data-bs-toggle="tab" data-bs-target="#nav-Pages" type="button"
-        role="tab" aria-controls="nav-Pages" aria-selected="false">{{Strings.MainPage_Tab_Pages}}</button>
+      <button data-testid="gotoPage-search3" class="nav-link active BtnNav" id="nav-Surah-tab" data-bs-toggle="tab"
+        data-bs-target="#nav-Surah" type="button" role="tab" aria-controls="nav-Surah"
+        aria-selected="true">{{Strings.MainPage_Tab_Surahs}}</button>
+      <button data-testid="gotoPage-search" class="nav-link BtnNav" id="nav-Juz-tab" data-bs-toggle="tab"
+        data-bs-target="#nav-Juz" type="button" role="tab" aria-controls="nav-Juz"
+        aria-selected="false">{{Strings.MainPage_Tab_Juzs}}</button>
+      <button data-testid="gotoPage-search2" class="nav-link BtnNav" id="nav-Pages-tab" data-bs-toggle="tab"
+        data-bs-target="#nav-Pages" type="button" role="tab" aria-controls="nav-Pages"
+        aria-selected="false">{{Strings.MainPage_Tab_Pages}}</button>
+      <button data-testid="gotoPage-search4" class="nav-link BtnNav" id="nav-ShortCusts-tab" data-bs-toggle="tab"
+        data-bs-target="#nav-ShortCusts" type="button" role="tab" aria-controls="nav-ShortCusts"
+        aria-selected="false">{{Strings.MainPage_Tab_ShortCusts}}</button>
     </div>
   </nav>
 
@@ -41,7 +47,20 @@
         </div>
       </div>
     </div>
-    
+
+    <div class="tab-pane fade" id="nav-ShortCusts" role="tabpanel" aria-labelledby="nav-ShortCusts-tab">
+      <div class="ContanierClass">
+        <div *ngFor="let shortCust of ShortCustsList">
+          <div (click)="gotoQuranPageByPage(shortCust.StartPage)" class="Block">
+            <span style="direction: rtl;white-space:break-spaces;">
+              {{ shortCust.Index }}.
+              {{ shortCust.Name }}
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
   </div>
 
 </div>

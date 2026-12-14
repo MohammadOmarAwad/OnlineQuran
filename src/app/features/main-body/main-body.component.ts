@@ -5,6 +5,7 @@ import { SurahModel } from '../../core/models/SurahModel';
 import { AyahModel } from '../../core/models/AyahModel';
 import { ActivatedRoute, Params } from '@angular/router';
 import { StringResource } from '../../core/resources/StringResource';
+import { ShortCutsResource } from '../../core/resources/ShortCutsResource';
 import { UtiltitiesService } from '../../core/services/Utiltities.Service';
 import { DataService } from '../../core/services/Data.Service';
 
@@ -20,6 +21,7 @@ export class MainBodyComponent implements OnInit {
   Strings = StringResource;
   AyahsList: AyahModel[] = [];
   SurahsList: SurahModel[] = [];
+  ShortCustsList = ShortCutsResource.ShortCustList;
   deviceType: string;
 
   constructor(
